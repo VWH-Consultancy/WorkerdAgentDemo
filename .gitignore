@@ -1,0 +1,10 @@
+node_modules
+.wrangler
+.cloudflare
+data
+dist
+build
+target
+.venv*
+python_modules
+pylock.toml

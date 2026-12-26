@@ -1,0 +1,17 @@
+name = "hello-agent-rs"
+main = "build/index.js"
+compatibility_date = "2026-12-01"
+
+[build]
+command = "worker-build --release"
+
+[vars]
+OLLAMA_URL = "http://localhost:11434"
+MODEL = "qwen3-coder:30b"
+
+[durable_objects]
+bindings = [{ name = "AGENT", class_name = "HelloAgent" }]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["HelloAgent"]
